@@ -15,9 +15,11 @@ sum_games([H|T], Total) :-
   Total is H + Rest.
 
 % (b) permutation(+List, ?Perm)
-
-
-
+permutation([],[]).
+permutation(List, [X|Perm]) :-
+  append(Left, [X|Right], List),
+  append(Left, Right, Rest),
+  permutation(Rest, Perm).
 
 % (c) first_state(?State)
 
