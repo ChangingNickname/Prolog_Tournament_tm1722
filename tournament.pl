@@ -5,14 +5,10 @@
 
 % (a) total_games(-TG)
 total_games(TG) :-
-  findall(NumGames, (played(Player, NumGames), player(Player)), GamesList),
-  sum_games(GamesList, TotalSum),
-  TG is TotalSum // 2.
-  
-sum_games([], 0).
-sum_games([H|T], Total) :-
-  sum_games(T, Rest),
-  Total is H + Rest.
+  played(a, GA),
+  played(b, GB),
+  played(c, GC),
+  TG is (GA + GB + GC) // 2.
 
 % (b) permutation(+List, ?Perm)
 permutation([],[]).
