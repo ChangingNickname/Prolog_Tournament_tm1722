@@ -22,7 +22,8 @@ permutation(List, [X|Perm]) :-
   permutation(Rest, Perm).
 
 % (c) first_state(?State)
-
+first_state([(X, 1), (Y, 1), (Z, 0)]) :-
+  permutation([a, b, c], [X, Y, Z]).
 
 
 
