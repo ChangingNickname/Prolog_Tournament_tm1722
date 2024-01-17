@@ -35,7 +35,7 @@ find_sequence(TG, CG, CS, Seq) :-
   (
     CG > 1,
     next_state(CS, NS),
-    [(, _), (, _), (SO, _)] = NS,
+    [(_, _), (_, _), (SO, _)] = NS,
     GN is TG - CG + 1,
     \+ played_game(SO, GN),
     NG is CG - 1,
